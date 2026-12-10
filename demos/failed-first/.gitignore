@@ -1,0 +1,5 @@
+.venv/
+.venv-before/
+.testmondata*
+__pycache__/
+.pytest_cache/
